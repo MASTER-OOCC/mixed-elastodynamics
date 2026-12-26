@@ -26,6 +26,7 @@ Rayleigh damping, 5 % in the modes 1 and 5 of the mixed model.
 | `6_direct.py` | direct integration, 8000 steps, both directions: solid–shell, Q1, mixed, Q2 | 3, 5, 27, 38 min | 0.2, 0.3, 0.8, 1.9 GB |
 | `7_modal.py` | modal superposition and spectral analysis | 5 s | |
 | `8_figures.py` | figures, and files for ParaView in `data/paraview/` | 1 min | |
+| `9_fourier.py` | Fourier spectrum of the base shear: elements, and direct against modal for each element | 1 min | |
 
 *Approximate, one process.
 
@@ -67,6 +68,12 @@ scripts 2 and 3 with `reference`, and then `python 5_tower.py convergence`. It n
 | Shear of the storeys, y | Drift of the storeys, y |
 |---|---|
 | ![Shear](figures/tower5a_shear.png) | ![Drift](figures/tower5b_drift.png) |
+
+| Fourier spectrum of the base shear, y | Direct and modal, mixed formulation, y |
+|---|---|
+| ![Elements](figures/tower7_elements_y.png) | ![Methods](figures/tower7_methods_y_mixed.png) |
+
+The folder `figures/` also has the spectra in x, and the comparison of both methods for the other three elements.
 
 | Von Mises stress, first storey | Vertical stress at the base |
 |---|---|
