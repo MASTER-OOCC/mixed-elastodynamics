@@ -27,6 +27,7 @@ Rayleigh damping, 5 % in the modes 1 and 5 of the mixed model.
 | `7_modal.py` | modal superposition and spectral analysis | 5 s | |
 | `8_figures.py` | figures, and files for ParaView in `data/paraview/` | 1 min | |
 | `9_fourier.py` | Fourier spectrum of the base shear: elements, and direct against modal for each element | 1 min | |
+| `10_mesh_figures.py` | figures of the mesh and of the assembly | 1 min | 1 GB |
 
 *Approximate, one process.
 
@@ -50,6 +51,16 @@ The matrices are written in `data/matrices/` and are not included in the reposit
 For the study of convergence, run the scripts 2 to 4 with the arguments `2` and `3` (and `4` for the solid–shell), the
 scripts 2 and 3 with `reference`, and then `python 5_tower.py convergence`. It needs 5 GB of memory. The reference of the tower,
 `python 5_tower.py reference`, has 5 million unknowns and needs 10 GB. Both results are already in `data/`.
+
+## Mesh and assembly
+
+| Unrolled wall | Corner and folds (thickness × 10) |
+|---|---|
+| ![Unrolled](figures/mesh1a_unrolled.png) | ![Fold](figures/mesh1b_fold.png) |
+
+| Walls on the mesh of the slab | System of the slabs |
+|---|---|
+| ![Contact](figures/mesh2a_contact.png) | ![Pattern](figures/mesh2b_pattern.png) |
 
 ## Results
 
